@@ -1,0 +1,13 @@
+best-national-statistics-site-20261126-0539 "Japan in Numbers" — STATUS: BUILT, NOT SUBMITTED (2026-11-27 ~09:25 WIB)
+Repo: https://github.com/Deffi69/best-national-statistics-site-20261126-0539
+Commit: 63ce82987d1ba23e7d6fc11a1574837e80ff9ba8 (branch master, pushed)
+Created: 2026-11-26T09:19:09Z (after opensAt 2026-11-26T05:39:00Z). About homepage = bounty URL, topic = makefun. LICENSE SPDX MIT. .makefun/owner.json wallet 8JFUmCg31jEj4UokbQQqnpuGUJQXmQ5rNqF6FhQqgS8P.
+Local kit check (makefun check, no transcripts): 4 passed, 1 failed, 15 skipped, 5 at-submission.
+  Passed: competition_open, snapshot (19 files, 508,110 bytes), license_osi, entrypoint.
+  Failed: transcripts_present ONLY (no bundle given — expected; main session bundles after this build session completes).
+  At submission: repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot — all satisfied (public, owner.json, created after open, commit pushed).
+Dossier: two main.ts runs byte-identical. First load 7 files, 15,662 bytes gzip-9; app 7 files / 47,498 bytes; dossier.json 529,833 bytes.
+Screenshots: 4 JPEGs, 57–107 KB each (limit 256 KiB), 1280x800 + 390x844 phone. Real renders via headless Chromium (puppeteer-core), zero console errors.
+Controls verified live: prefecture search (kyoto -> 1 row), region filter (Kyushu -> 8, A-Z), sort, pyramid unit toggle, GDP range toggle, all 7 routes + 404 page.
+Deadline: Sat 29 Nov 2026 12:39 WIB. Blind rounds: next cutoff 2026-11-26T23:39Z — submit ASAP for more judge matches.
+Next step (main session): show screenshots to Yosef, then bundle (with system prompt + parent chain + muse-usage) and submit with --keypair.
